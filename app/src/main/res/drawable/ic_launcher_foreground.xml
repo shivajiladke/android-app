@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Beautiful Glowing Center Orb -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M54,24 A30,30 0 1,1 53.9,24 Z" />
+        
+    <!-- Sleek Neon Cyan Triangle Play Button -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M44,38 L70,54 L44,70 Z" />
+        
+    <!-- AI Sparkle Star 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,28 L80,34 L86,36 L80,38 L78,44 L76,38 L70,36 L76,34 Z" />
+
+    <!-- AI Sparkle Star 2 -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M30,68 L31,71 L34,72 L31,73 L30,76 L29,73 L26,72 L29,71 Z" />
+</vector>
